@@ -30,7 +30,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">RMV Form Filler &nbsp;·&nbsp; Last updated: 7 December 2026</p>
+<p class="updated">RMV Form Filler &nbsp;·&nbsp; Last updated: 16 December 2026</p>
 
 <div class="highlight">
   <strong>In short:</strong> Signing in with Google is required to use the app and the web portal. We store
@@ -38,8 +38,9 @@
   active Pro subscription, and until when) so that subscription works across both the app and
   <strong>www.rmvfiller.app</strong>. The details you enter to fill a form are sent securely to our servers
   solely to generate your PDF and check your subscription status — then discarded. We do not keep a copy of
-  your form data or your generated PDF. There is no advertising, analytics, or tracking of how you use the app
-  or website.
+  your form data or your generated PDF. If you contact us from the app's Help &amp; feedback, we keep your message
+  (and a screenshot, if you add one) and a few details about your app, so we can reply. There is no advertising,
+  analytics, or tracking of how you use the app or website.
 </div>
 
 <h2>Signing in with Google (required)</h2>
@@ -108,7 +109,40 @@
     address, name, account ID or any form content, and it can't be turned back into them. This marker is
     kept after you delete your account (see "Deleting your data" below).
   </li>
+  <li>
+    <strong>Purchase link.</strong> We link each Google Play subscription to the Google account that uses it,
+    so it can't be used by someone else. We keep a one-way code made from the purchase, the same irreversible
+    Google-account code as the free-generation marker above (made with a secret key, not from your email or
+    name), and the date the subscription ends. Neither code can be turned back into the purchase or your
+    account. Because the link is tied to your Google account and not to your app account, your subscription
+    keeps working if you delete your account and sign in again with the same Google account; only a different
+    Google account is refused. We delete the link <strong>6 months after the subscription ends</strong>. It is kept
+    after you delete your account until then (see "Deleting your data" below).
+  </li>
 </ul>
+
+<h2>When you contact us from the app</h2>
+<p>
+  If you use <strong>Help &amp; feedback</strong> in the Android app, we receive what you write, the type of message
+  you chose (get help, report a problem or request a feature), and, only if you add one, one screenshot. We also
+  receive a few details about your app so we can fix problems: the app version, your Android version, your phone
+  model, your subscription type (none, Leasing, Individuals or Pro) and the app language. Before you send, the app
+  shows you exactly what will be sent. If you reply in the same conversation, we receive your reply too.
+</p>
+<p>
+  We do <strong>not</strong> receive the forms you fill in, or any NIC numbers, names or vehicle numbers, from the app.
+  Please don't type them into your message or show them in a screenshot.
+</p>
+<p>
+  We use your messages only to answer you and to improve the app. They are stored on Google Firebase servers
+  (Google Cloud, Mumbai region), linked to your account, and only you and the developer can read them. When you
+  send a new message, the developer gets an email saying a message has arrived; the email does not include what
+  you wrote. We don't sell or share your messages.
+</p>
+<p>
+  We delete screenshots 90 days after a conversation is closed, and whole conversations one year after they are
+  closed. If you delete your account, your messages and screenshots are deleted at the same time.
+</p>
 
 <h2>Subscription verification (Android app)</h2>
 <p>
@@ -122,6 +156,12 @@
   To confirm a subscription is genuinely active, the app securely verifies your purchase directly with
   Google, and — for the Pro tier — updates the subscription-status record described above, so your web portal
   access stays in sync automatically.
+</p>
+<p>
+  We link your subscription to your Google account so it can't be used by someone else. When you subscribe, the
+  app gives Google Play a one-way code made from your Google account ID (not your email or name), and our servers
+  check that a subscription is being used by the same Google account that bought it (see "Purchase link"
+  above).
 </p>
 
 <h2>The web portal (www.rmvfiller.app)</h2>
@@ -171,7 +211,8 @@
   The app and web portal do not include advertising SDKs, analytics libraries, or any other third-party
   tracking tools. We do not track how you use the app or website, what screens you visit, or your behavior
   beyond what's described above (your account identity, subscription status, an anonymous generation
-  count, and the free-generation marker).
+  count, the free-generation marker, the purchase link, and any messages you send us through Help &amp;
+  feedback).
 </p>
 
 <h2>Data security</h2>
@@ -179,7 +220,9 @@
   All communication between the app or portal and our servers is encrypted in transit (HTTPS). Your
   subscription-status record is protected so that only your own signed-in account can read it — no other
   user, however they authenticate, can read or write it, and it can only ever be updated by our own systems,
-  never directly by any app, browser, or user.
+  never directly by any app, browser, or user. Your Help &amp; feedback messages and screenshots can't be read or
+  changed directly by any app or browser either: they are only reached through our own servers, which let only
+  you and the developer read them.
 </p>
 
 <h2>Deleting your data</h2>
@@ -189,8 +232,8 @@
   www.rmvfiller.app, or by uninstalling the app entirely.
 </p>
 <p>
-  You can delete your account entirely (your sign-in record, subscription-status record, and generation count)
-  in any of these ways:
+  You can delete your account entirely (your sign-in record, subscription-status record, generation count, and
+  any Help &amp; feedback messages and screenshots) in any of these ways:
 </p>
 <ul>
   <li><strong>In the Android app:</strong> Settings → Account → Delete account, then confirm.</li>
@@ -206,14 +249,17 @@
 </ul>
 <p>
   Deleting in the app or on the web takes effect immediately and can't be undone. We don't keep a copy of your
-  account record, subscription-status record, or generation count after deletion. If you sign in again later,
+  account record, subscription-status record, generation count, or Help &amp; feedback messages and screenshots
+  after deletion. If you sign in again later,
   a new account is created.
 </p>
 <p>
-  <strong>What we keep after deletion:</strong> only the irreversible free-generation marker
-  described above, which records that the Google account has used its free generation. We keep it to prevent
-  abuse of the free generation. It contains no email address, name or form content, and it can't be turned back
-  into your identity. If you sign in again with the same Google account, you won't get another free generation.
+  <strong>What we keep after deletion:</strong> only two irreversible records, described above. The
+  free-generation marker records that the Google account has used its free generation; we keep it to prevent
+  abuse of the free generation, and if you sign in again with the same Google account, you won't get another free
+  generation. The purchase link records which Google account a Play subscription belongs to; we keep it so the
+  subscription still can't be used by someone else, and delete it 6 months after the subscription ends. Neither
+  contains an email address, name or form content, and neither can be turned back into your identity.
 </p>
 <p>
   <strong>Deleting your account does not cancel a Google Play subscription.</strong> If you have one, cancel it
